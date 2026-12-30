@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "013-zero-dep-raft-election-and",
+  "repoNumber": 13,
+  "stack": "go",
+  "edition": "lite",
+  "pipelineStages": [
+    "Node state machine",
+    "term/vote logic",
+    "quorum lease",
+    "transport/storage interfaces"
+  ],
+  "verificationStrategy": "Deterministic simulation; fault injection; safety/liveness tests",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
